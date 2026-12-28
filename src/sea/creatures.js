@@ -5,7 +5,7 @@ import { calmOn } from '../core/assist.js';
 // The dive's ambient creatures (the underwater round): round shapes that read from the side view, never flat or
 // edge-on, each with its own motion. A sea turtle that paddles back and forth (turning round, not popping), a
 // school of little fish that turns as one and swishes its tails, and jellies (a soft bell that pulses, frilly
-// ribbons that trail). Fish critters' tails swish too (dive.js, sea.js marks the tail).
+// ribbons that trail). Fish critters' tails swish too (things.js marks the tail).
 
 const INK = 0x2b2340;
 
@@ -187,7 +187,7 @@ export function animateSchool(S, t, dt, center) {
   }
 }
 
-/** Swish a fish critter's tail (sea.js makeFish marks it) and keep it turned a little toward the camera. */
+/** Swish a fish critter's tail (things.js makeFish marks it) and keep it turned a little toward the camera. */
 export function swishFish(model, t, ph, moving) {
   const tail = model.userData.tailMesh;
   if (tail) tail.rotation.y = Math.sin(t * (moving ? 11 : 5) + ph) * (moving ? 0.5 : 0.25);

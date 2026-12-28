@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { BaseScene } from '../core/scene.js';
 import { setPadLayout } from '../core/input.js';
 import { Character } from '../core/character.js';
-import { toon, basic } from '../core/palette.js';
+import { toon } from '../core/palette.js';
 import { seeded } from '../core/world.js';
 import { t, tFor, cap } from '../core/i18n.js';
 import { esc } from '../core/ui.js';
@@ -21,7 +21,7 @@ import { DiveLook } from './look.js';
 import { makeTurtle, animateTurtle, makeSchool, animateSchool, makeJelly, animateJelly } from './creatures.js';
 import { thumb } from './thumbs.js';
 import { injectHudStyle } from './hud.js';
-import { mesh, box, cyl, sph, cone, ico } from './kit.js';
+import { mesh, box, cyl, sph } from './kit.js';
 import { ToastQueue } from './toasts.js';
 
 // A dive from the toy boat: a side view of the sea under it. Swim with the stick, blow a bubble net at somebody ([B] with
@@ -30,7 +30,6 @@ import { ToastQueue } from './toasts.js';
 // Each creature has a way of its own (folk.js). Deeper needs flippers (the current) and the big air tank; the cave needs
 // the lamp. Day, evening, or night is the child's own choice (tank.js): others are out at other times.
 
-const SURFACE = 0;
 const X_MIN = -46, X_MAX = 62;
 const CAVE_X = 46; // the glow cave behind the east reef (needs the sea lamp)
 const CURRENT_Y = -10.5, DEEP_Y = -22.5;

@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { COLORS, toon } from '../core/palette.js';
-import { mesh, box, cyl, sph, cone, ico, WOOD, WOOD_DARK } from './kit.js';
+import { mesh, box, cyl, sph, cone, ico, WOOD_DARK } from './kit.js';
 
 // Crab friends (the owner's crab update): cute toon crabs that are always friendly (red beach crabs, snow
 // crabs, lobsters, babies and hermit crabs), the shells hermit crabs wear (found and crafted ones), the

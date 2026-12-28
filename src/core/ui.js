@@ -1,5 +1,4 @@
 import * as THREE from 'three';
-import { t } from './i18n.js';
 import { symbolOf, symHtml } from './palette.js';
 
 const _v = new THREE.Vector3();
@@ -39,14 +38,6 @@ export class UI {
     this.barCache = '';
   }
 
-  setTop(html) {
-    if (this.top.innerHTML !== html) this.top.innerHTML = html;
-  }
-
-  setCorner(html) {
-    if (this.corner.innerHTML !== html) this.corner.innerHTML = html;
-  }
-
   toast(text, ms = 1600) {
     const el = document.createElement('div');
     el.className = 'toast';
@@ -61,15 +52,6 @@ export class UI {
     el.innerHTML = `<div class="banner-title">${esc(title)}</div>${sub ? `<div class="banner-sub">${esc(sub)}</div>` : ''}`;
     this.center.appendChild(el);
     return new Promise((res) => setTimeout(() => { el.remove(); res(); }, ms));
-  }
-
-  async countdown(audio, ms = 600) {
-    for (const n of ['3', '2', '1']) {
-      audio.play('beep');
-      await this.banner(n, '', ms);
-    }
-    audio.play('go');
-    this.banner(t('go'), '', 700);
   }
 
   /** Bottom chips, one per player. fmt(p) returns the value text. */

@@ -23,13 +23,6 @@ const en = {
   'pad.down': 'D-pad ↓',
   'pad.leftRight': 'D-pad ←/→',
   'gamepad': 'Gamepad',
-  'game.tachyon': 'Tachyon',
-  'game.starlite': 'Starlite',
-  'game.foothold': 'Foothold',
-  'game.starhop': 'Starhop',
-  'game.soulspire': 'Soulspire',
-  'game.beanopocene': 'Beanopocene',
-  'game.tenning': 'Tenning',
   'voice.none': 'This device has no English voice to read with',
   'voice.sample': 'Hi! This is how I sound now.',
   'pause.title': 'Paused',
@@ -60,13 +53,6 @@ const no = {
   'pad.down': 'Styrekryss ↓',
   'pad.leftRight': 'Styrekryss ←/→',
   'gamepad': 'Spillkontroll',
-  'game.tachyon': 'Tachyon',
-  'game.starlite': 'Starlite',
-  'game.foothold': 'Foothold',
-  'game.starhop': 'Starhop',
-  'game.soulspire': 'Soulspire',
-  'game.beanopocene': 'Beanopocene',
-  'game.tenning': 'Tenning',
   'voice.none': 'Denne enheten har ingen norsk stemme å lese med',
   'voice.sample': 'Hei! Sånn høres jeg ut nå.',
   'pause.title': 'Pause',
@@ -82,7 +68,7 @@ export function setLang(l) {
   document.documentElement.lang = lang === 'no' ? 'nb' : 'en';
 }
 
-/** Every key each language has (built in and added with addStrings): tests/strings.mjs, the missing-string check. */
+/** Every key each language has (built in and added with addStrings): tests/strings.test.mjs, the missing-string check. */
 export function stringKeys() {
   return { en: Object.keys(en), no: Object.keys(no) };
 }
