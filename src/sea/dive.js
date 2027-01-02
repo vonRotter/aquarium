@@ -282,7 +282,7 @@ export class DiveScene extends BaseScene {
 
   buildDiver() {
     const p = this.players[0];
-    const ch = new Character(p?.color ?? 0x4cc9f0, { hat: 0 });
+    const ch = new Character(p?.color ?? 0x4cc9f0, { animal: p?.animal });
     // the diving gear and the swim stroke (swim.js): mask, mouthpiece, tank, arms, flippers, the scooter
     this.swim = new Swimmer(ch, this.save, this.scene);
     this.scene.add(ch.group);

@@ -50,6 +50,7 @@ export async function press(page, code) {
 
 /** The pause menu's items (opened if it is not), and one picked by name. */
 export async function pause(page) {
+  await page.waitForFunction(() => !window.game.switching, null, { timeout: 20000 }); // (no menu behind the wipe)
   for (let i = 0; i < 3 && !(await page.evaluate(() => !!window.game.pause)); i++) await press(page, 'Escape');
   return page.evaluate(() => (window.game.pause ? window.game.pauseItems() : null));
 }
